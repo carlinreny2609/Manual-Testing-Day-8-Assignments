@@ -1,0 +1,26 @@
+ What is Agile Test Quadrant? If i have to do Experience Based Testing, which test quadrant i need to choose and why?
+
+
+Agile Testing Quadrants are a method to organize different types of tests into four groups.
+
+- They help testers figure out what to test and how to test it, since testing all modules is impossible.
+
+- The quadrants are flexible, so teams can pick the right method depending on the situation.
+
+If i have to do Experience Based Testing,  test quadrant 3 should be chosen.
+
+because , With the help of 3rd quadarant we van create scenarios as per our need and test effectively
+
+Quadrant 3: Supports the Team by 
+
+- Exploratory testing 
+- Scenario testing 
+
+• Quadrant 3  techniques  assist the team in critiquing the product by approaching it
+from a business perspective.
+
+• It includes exploratory testing, scenarios, usability testing, user acceptance testing, and alpha and
+beta testing.
+
+
+With the help of 3rd quadarant we van create scenarios as per our need and test effectively
